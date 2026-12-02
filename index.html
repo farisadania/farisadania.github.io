@@ -768,12 +768,82 @@
       border-bottom: 1px solid var(--ink);
     }
 
-    .about-quote {
-      align-self: stretch;
-      margin: 0;
+    .about-quote-column {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
       padding: 34px 32px 34px 0;
+    }
+
+    .about-quote {
+      margin: 0;
       color: #365adb;
       font: 600 clamp(30px, 4vw, 48px)/1.08 var(--serif);
+    }
+
+    .about-project {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 22px;
+      align-items: center;
+      gap: 9px;
+      padding: 9px;
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      background: #365adb;
+      box-shadow: 0 4px 0 rgba(41, 37, 33, .2);
+    }
+
+    .about-project-screen {
+      padding: 14px 12px;
+      border: 2px solid rgba(41, 37, 33, .3);
+      border-radius: 6px;
+      background-color: #292521;
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(245, 241, 232, .7) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 83% 25%, rgba(245, 241, 232, .55) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 72% 82%, rgba(195, 168, 120, .8) 0 1px, transparent 1.5px),
+        radial-gradient(ellipse at 78% 35%, transparent 0 23px, rgba(195, 168, 120, .35) 24px 25px, transparent 26px),
+        radial-gradient(ellipse at 78% 35%, transparent 0 36px, rgba(54, 90, 219, .55) 37px 38px, transparent 39px);
+      box-shadow: inset 0 2px 6px rgba(41, 37, 33, .12);
+    }
+
+    .about-project h3 {
+      margin: 0 0 9px;
+      color: var(--cream);
+      font: 600 14px/1.5 var(--sans);
+    }
+
+    .about-project a {
+      color: var(--acid);
+      font: 9px var(--mono);
+      text-transform: uppercase;
+    }
+
+    .about-project a:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .about-project-controls {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .about-project-controls span:first-child {
+      width: 14px;
+      height: 14px;
+      border: 2px solid var(--ink);
+      border-radius: 50%;
+      background: var(--acid);
+    }
+
+    .about-project-controls span:last-child {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cream);
     }
 
     .about-copy {
@@ -1180,8 +1250,11 @@
         grid-template-columns: 1fr;
       }
 
-      .about-quote {
+      .about-quote-column {
         padding: 24px 0;
+      }
+
+      .about-quote {
         font-size: 34px;
       }
 
@@ -1566,10 +1639,23 @@
     </header>
 
     <div class="about-layout">
-      <blockquote class="about-quote">
-        “The form of the data changes. The aim stays the same:
-        make the evidence useful.”
-      </blockquote>
+      <div class="about-quote-column">
+        <blockquote class="about-quote">
+          “The form of the data changes. The aim stays the same:
+          make the evidence useful.”
+        </blockquote>
+
+        <article class="about-project">
+          <div class="about-project-screen">
+            <h3>Olist Customer Experience: Predicting Dissatisfaction and Improving Seller Performance</h3>
+            <a href="https://github.com/farisadania/olist_customer_experience" target="_blank" rel="noopener noreferrer">GitHub source code ↗</a>
+          </div>
+          <div class="about-project-controls" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </div>
+        </article>
+      </div>
 
       <div class="about-copy">
         <p>I hold an MSc in Data Science from the University of Aberdeen and a BSc (Hons) in Mathematics from MARA University of Technology in Malaysia, both with First Class Honours.</p>
