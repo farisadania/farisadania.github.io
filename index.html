@@ -736,6 +736,7 @@
     /* About spread */
     .about-section {
       background: var(--cream);
+      padding-bottom: 52px;
     }
 
     .about-section .section-heading {
@@ -811,6 +812,12 @@
       margin: 0 0 9px;
       color: var(--cream);
       font: 600 14px/1.5 var(--sans);
+    }
+
+    .about-project-status {
+      margin: 0 0 8px;
+      color: var(--acid);
+      font: 9px var(--mono);
     }
 
     .about-project a {
@@ -891,6 +898,7 @@
     .toolkit-section {
       background: var(--cream);
       color: var(--ink);
+      padding-top: 52px;
     }
 
     .toolkit-section .section-label {
@@ -1244,6 +1252,14 @@
       .about-section .section-heading {
         grid-template-columns: 1fr;
         gap: 14px;
+      }
+
+      .about-section {
+        padding-bottom: 32px;
+      }
+
+      .toolkit-section {
+        padding-top: 32px;
       }
 
       .about-layout {
@@ -1647,6 +1663,7 @@
 
         <article class="about-project">
           <div class="about-project-screen">
+            <p class="about-project-status">Project in progress...</p>
             <h3>Olist Customer Experience: Predicting Dissatisfaction and Improving Seller Performance</h3>
             <a href="https://github.com/farisadania/olist_customer_experience" target="_blank" rel="noopener noreferrer">GitHub source code ↗</a>
           </div>
